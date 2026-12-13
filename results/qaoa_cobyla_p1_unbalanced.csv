@@ -1,0 +1,5 @@
+instance,rep,qubits,status,slacks_ok,x,energy,G,seconds
+1,0,5,infeasible,n/a,"(0, 1, 1)",-4.2147,-5.7147,0.55
+1,1,5,infeasible,n/a,"(0, 1, 1)",-4.2147,-5.7147,0.58
+2,0,5,optimal,n/a,"(0, 1, 0)",-4.2687,-4.2687,0.50
+2,1,5,optimal,n/a,"(0, 1, 0)",-4.2687,-4.2687,0.46
