@@ -76,7 +76,7 @@ def main():
             if args.sampler == "qpu":
                 kwargs["return_embedding"] = True
             t0 = time.perf_counter()
-            ss = sampler.sample(model.bqm, **kwargs)
+            ss = sampler.sample(model.bqm, **kwargs, seed=10598)
             dt = time.perf_counter() - t0
 
             opt = feas = inf = 0

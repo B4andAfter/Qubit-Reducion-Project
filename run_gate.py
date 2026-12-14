@@ -141,7 +141,7 @@ def main():
                 times.append(dt)
                 slack_col = "n/a" if args.encoding == "unbalanced" else d["slacks_ok"]
                 w.writerow([i, rep, model.num_qubits, status, slack_col, d["x"],
-                            f"{d['energy']:.4f}", f"{d['G']:.4f}", f"{dt:.2f}",f"{p_opt:.2f}"])
+                            f"{d['energy']:.4f}", f"{d['G']:.4f}", f"{dt:.2f}",f"{p_opt:.4f}"])
                 fh.flush()
             print(f"#{i:>2} q={model.num_qubits:>2}  optimal {statuses['optimal']:>2}  "
                   f"feasible {statuses['feasible']:>2}  infeasible {statuses['infeasible']:>2}  "
